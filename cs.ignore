@@ -1,0 +1,6 @@
+# Hassas veritabanı bağlantı bilgileri
+db.php
+
+# Geçici dosyalar
+*.log
+.DS_Store

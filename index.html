@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>CS2 Turnuvası Giriş</title>
+<link href="https://fonts.googleapis.com/css2?family=Orbitron&display=swap" rel="stylesheet">
+<style>
+body {
+background-image: url('cs2.jpg');
+background-size: cover;          /* Resmi ekranı kaplayacak şekilde ölçekle */
+background-attachment: fixed;    /* Kaydırma yapıldığında resmin sabit kalmasını sağlar */
+background-position: center;     /* Resmi ortalar */
+background-color: orangered;
+font-family: 'Orbitron', sans-serif;
+color: white;
+text-align: center;
+}
+
+.login-box {
+background-color: rgba(0, 0, 0, 0.5);
+padding: 40px;
+width: 400px;
+margin: 100px auto;
+border-radius: 10px;
+}
+
+input {
+display: block;
+margin: 20px auto;
+padding: 10px;
+width: 80%;
+border: none;
+border-radius: 5px;
+font-size: 18px;
+}
+
+button {
+padding: 10px 30px;
+font-size: 20px;
+background-color: #ffdf00;
+border: none;
+border-radius: 5px;
+cursor: pointer;
+}
+
+button:hover {
+background-color: #ffaa00;
+}
+</style>
+</head>
+
+<body>
+
+<h1>CS2 TURNUVASI</h1>
+
+<div class="login-box">
+<h1>Giriş Yap</h1>
+<form action="login.php" method="POST">
+<input type="text" name="username" placeholder="Kullanıcı Adı" required>
+<input type="password" name="password" placeholder="Şifre" required>
+<button type="submit">Giriş</button>
+</form>
+</div>
+</body>
+</html>
